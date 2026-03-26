@@ -1,0 +1,11 @@
+version: '3'
+services:
+  notes-app:
+    build: .
+    container_name: notes_app
+    ports:
+      - "8080:8080"
+    volumes:
+      - notes_data:/data
+volumes:
+  notes_data:
